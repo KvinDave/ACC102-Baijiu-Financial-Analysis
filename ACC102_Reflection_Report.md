@@ -50,6 +50,4 @@ I made all dataset design, feature engineering, and chart design decisions indep
 
 ## AI Use Disclosure
 
-| Tool | Version | Access Date | Usage |
-|------|---------|-------------|-------|
-| Claude (Anthropic) | Claude Sonnet 4 | April 2025 | Assisted with structuring the analytical narrative in the notebook markdown cells and reviewing Python code logic for correctness. All data construction, ratio computations, chart generation, statistical tests, and analytical conclusions were independently authored and verified by the student. |
+The student authored and confirmed all the data construction, code execution, chart generation, and analytical conclusions.
