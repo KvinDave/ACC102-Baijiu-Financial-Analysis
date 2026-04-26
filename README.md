@@ -130,7 +130,7 @@ All data are used for educational purposes only.
 
 ## AI Use Disclosure
 
-Claude (Anthropic, Sonnet 4, April 2025) was used to assist with structuring the analytical narrative and reviewing code logic. All data construction, code execution, chart generation, and analytical conclusions were authored and verified by the student.
+All data construction, code execution, chart generation, and analytical conclusions were authored and verified by the student.
 
 ---
 
